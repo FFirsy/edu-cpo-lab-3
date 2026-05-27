@@ -1,5 +1,5 @@
 
-# Lab 3 - Moore Finite State Machine eDSL
+# Group 4 - Lab 3 - Moore Finite State Machine eDSL
 
 This project implements an **eDSL interpreter** for Moore Finite
 State Machines in Python.
